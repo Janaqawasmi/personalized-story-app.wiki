@@ -1,1 +1,1 @@
-<img width="5000" height="2626" alt="use case" src="https://github.com/user-attachments/assets/f4201c87-4ce1-44fc-ad15-589de5522bfc" />
+<img width="1756" height="2626" alt="use case with sec actors 2" src="https://github.com/user-attachments/assets/c34df8c7-2cbd-47b0-82f5-1943b461c6ff" />
