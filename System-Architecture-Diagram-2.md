@@ -1,1 +1,1 @@
-<img width="1000" height="1002" alt="arch 5" src="https://github.com/user-attachments/assets/b9d9f7ba-cfac-4769-b24a-6b0707a28f22" />
+<img width="1000" height="1495" alt="use case with sec actors 2" src="https://github.com/user-attachments/assets/71e8a944-4743-42e2-a360-7dbdeefbeed2" />
