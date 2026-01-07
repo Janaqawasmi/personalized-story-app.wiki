@@ -1839,7 +1839,3 @@ Stores and manages generated content files (images, PDFs, audio).
 - **Child Profile:** Information about the child (name, age, gender, interests)
 - **Visual Style:** Art style for story images (watercolor, cartoon, etc.)
 
----
-
-*Document Version: 1.0*  
-*Last Updated: [Current Date]*
